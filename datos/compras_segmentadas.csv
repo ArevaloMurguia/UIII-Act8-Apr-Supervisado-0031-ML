@@ -1,0 +1,19 @@
+﻿Ticket_ID,Total_Compra,Articulos_Carrito,Seccion_Principal,Segmento,Perfil,Recomendacion
+T-001,25,3,Panadería,0,Comprador ahorrador,Cupones y descuentos en productos básicos.
+T-002,30,4,Bebidas,0,Comprador ahorrador,Cupones y descuentos en productos básicos.
+T-003,22,2,Snacks,0,Comprador ahorrador,Cupones y descuentos en productos básicos.
+T-004,28,4,Lácteos,0,Comprador ahorrador,Cupones y descuentos en productos básicos.
+T-005,180,35,Despensa,3,Comprador frecuente,Promociones por volumen y productos frecuentes.
+T-006,210,40,Carnes,1,Comprador de alto consumo,Paquetes familiares y puntos de recompensa.
+T-007,195,38,Despensa,1,Comprador de alto consumo,Paquetes familiares y puntos de recompensa.
+T-008,220,42,Frutas,1,Comprador de alto consumo,Paquetes familiares y puntos de recompensa.
+T-009,85,14,Limpieza,2,Comprador ocasional,Ofertas combinadas en diferentes secciones.
+T-010,90,15,Higiene,2,Comprador ocasional,Ofertas combinadas en diferentes secciones.
+T-011,80,13,Limpieza,2,Comprador ocasional,Ofertas combinadas en diferentes secciones.
+T-012,95,16,Congelados,2,Comprador ocasional,Ofertas combinadas en diferentes secciones.
+T-013,35,5,Bebidas,0,Comprador ahorrador,Cupones y descuentos en productos básicos.
+T-014,45,7,Panadería,0,Comprador ahorrador,Cupones y descuentos en productos básicos.
+T-015,160,30,Carnes,3,Comprador frecuente,Promociones por volumen y productos frecuentes.
+T-016,240,45,Despensa,1,Comprador de alto consumo,Paquetes familiares y puntos de recompensa.
+T-017,110,20,Lácteos,2,Comprador ocasional,Ofertas combinadas en diferentes secciones.
+T-018,130,24,Frutas,3,Comprador frecuente,Promociones por volumen y productos frecuentes.
